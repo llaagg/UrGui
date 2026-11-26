@@ -1,3 +1,5 @@
+<img src="./art/icon.png" alt="UrGui icon" width="96">
+
 # Universal Interaction Model
 
 See [STANDARD.md](./STANDARD.md) for the draft standard, [PROTOCOL.md](./PROTOCOL.md) for the conceptual interaction protocol, and [IMPLEMENTATION.md](./IMPLEMENTATION.md) for the proposed implementation architecture.
@@ -30,4 +32,4 @@ The architecture separates **what, how, and where**.
 
 These are illustrative presentations, not guaranteed native widgets or a requirement to render list items. Actual availability depends on the platform and device; voice presentations use prompts rather than visual widgets. An Arduino renderer may need build-time generation from the JSON definition and is limited by its board's memory and input/output hardware.
 
-![Concept art showing the same controls across graphical, terminal, XR, embedded, and voice interfaces](./Concept.png)
+![Concept art showing the same controls across graphical, terminal, XR, embedded, and voice interfaces](./art/Concept.png)
