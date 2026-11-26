@@ -12,7 +12,7 @@ A device-independent UI architecture that separates interaction into three layer
 | --- | --- | --- |
 | Input modalities | How intent is expressed | Keyboard, mouse, touch, voice, gaze, gesture, pen, controller |
 | Interaction primitives | What the user does | Select, navigate, activate, command, edit, choose, manipulate, inspect, adjust, feedback, context, delegate |
-| Presentation environments | Where interaction happens | TUI, GUI, mobile, AAA games, XR, embedded (including Arduino), web, wearables, smart TVs, kiosks, automotive systems, voice-only interfaces |
+| Presentation environments | Where interaction happens | TUI, GUI, mobile, AAA games, XR, embedded (including Arduino), web, wearables, smart TVs, kiosks, automotive systems, voice-only interfaces, Microsoft Teams |
 
 **Core principle:** One interaction model, multiple input methods, multiple renderers.
 
@@ -31,5 +31,7 @@ The architecture separates **what, how, and where**.
 | Container | Entity or list | Field group or panel | Field group or panel | Spatial panel | Group or panel, if available | Group of prompts |
 
 These are illustrative presentations, not guaranteed native widgets or a requirement to render list items. Actual availability depends on the platform and device; voice presentations use prompts rather than visual widgets. An Arduino renderer may need build-time generation from the JSON definition and is limited by its board's memory and input/output hardware.
+
+Microsoft Teams could present controls using Adaptive Cards, with an adapter forwarding submitted values and actions to application logic. Card capabilities and host support limit which interactions can be represented.
 
 ![Concept art showing the same controls across graphical, terminal, XR, embedded, and voice interfaces](./art/Concept.png)
