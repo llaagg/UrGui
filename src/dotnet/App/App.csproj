@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\..\lib\UrGui.Lib.Net\UrGui.Lib.Net.csproj" />
+    <ProjectReference Include="..\..\..\lib\dotnet\UrGui.Lib.Net\UrGui.Lib.Net.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
