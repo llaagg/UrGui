@@ -16,6 +16,8 @@ A renderer maps semantic controls to a platform's widgets or equivalent presenta
 
 Each renderer must account for its platform's capabilities. Unsupported definitions should produce explicit errors rather than being silently ignored.
 
+Schema metadata can express field constraints independently of UI metadata that suggests a presentation. Renderers may fall back from an unsupported optional presentation hint to a suitable alternative, with a visible notice; they must not silently discard unsupported constraints. Application logic remains responsible for validating changes.
+
 ### Bindings
 
 Bindings connect renderer controls to entity values and application actions. They translate user intent into change or invoke requests and return state and results to the renderer. Bindings may use in-process calls or a transport adapter; neither a specific language nor a remote service is required.

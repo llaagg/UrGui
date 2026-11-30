@@ -48,6 +48,17 @@ The model defines three semantic control types:
 
 A control describes a device-independent concept. A widget is a platform-specific presentation of a control. For example, a value control may be presented as a numeric input or a voice prompt.
 
+### Metadata for richer controls
+
+Metadata can enrich the model without adding a semantic control type for every widget:
+
+- **Schema metadata** describes the meaning and permitted values of a field, such as a minimum and maximum or a set of allowed choices. These constraints apply regardless of the renderer; application logic must validate changes.
+- **UI metadata** suggests a presentation, such as a slider, dropdown, or multiline text input. A presentation hint does not change the field's type or validation rules.
+
+For example, a volume field could declare an integer range of 0–100 in its schema, while its UI control suggests a slider. Another renderer could present the same field as a numeric input or a spoken question. A field with a fixed set of choices could similarly be presented as a dropdown.
+
+Presentation hints are optional: if a renderer cannot use one, it may use another suitable presentation and should make the fallback visible. A renderer must not silently ignore unsupported constraints or claim that a value is valid without the application logic's confirmation. The metadata vocabulary, serialization, constraint combinations, dynamic choices, and rules for required presentations remain to be defined.
+
 ## 5. Default mapping
 
 Starting from the root entity, members map to controls as follows:
